@@ -37,6 +37,7 @@ const columns: TableColumn<UiKit>[] = [
     width: pixel(280),
   },
   {
+    align: "center",
     header: "Resources",
     key: "resources",
     renderCell: uiKitTableRenderResourcesCell,

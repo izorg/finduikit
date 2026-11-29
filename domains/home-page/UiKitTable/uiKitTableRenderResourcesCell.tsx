@@ -1,45 +1,66 @@
-import { HStack, Icon, Link } from "@astryxdesign/core";
-import { IconBrandFigma, IconBrandGithub, IconBrandStorybook, IconWorld } from "@tabler/icons-react";
+import { HStack, Icon, Link, Tooltip } from "@astryxdesign/core";
+import * as stylex from "@stylexjs/stylex";
+import {
+  IconBrandFigma,
+  IconBrandGithub,
+  IconBrandStorybook,
+  IconWorld,
+} from "@tabler/icons-react";
 
 import type { UiKit } from "../../ui-kit";
+import type { ComponentProps, ComponentType } from "react";
+
+const styles = stylex.create({
+  disabled: {
+    opacity: 0.1,
+  },
+});
+
+const resources = [
+  {
+    icon: IconWorld,
+    key: "homepage",
+    label: "Homepage",
+  },
+  {
+    icon: IconBrandGithub,
+    key: "repository",
+    label: "GitHub",
+  },
+  {
+    icon: IconBrandFigma,
+    key: "figma",
+    label: "Figma",
+  },
+  {
+    icon: IconBrandStorybook,
+    key: "storybook",
+    label: "Storybook",
+  },
+] satisfies {
+  icon: ComponentType<ComponentProps<"svg">>;
+  key: keyof UiKit;
+  label: string;
+}[];
 
 export const uiKitTableRenderResourcesCell = (uiKit: UiKit) => (
-  <HStack gap={1}>
-    <Link
-      aria-label="Homepage"
-      href={uiKit.homepage}
-      target="_blank"
-      tooltip="Homepage"
-    >
-      <Icon icon={IconWorld} />
-    </Link>
-    <Link
-      aria-label="GitHub"
-      href={uiKit.repository}
-      target="_blank"
-      tooltip="GitHub"
-    >
-      <Icon icon={IconBrandGithub} />
-    </Link>
-    {uiKit.figma && (
-      <Link
-        aria-label="Figma"
-        href={uiKit.figma}
-        target="_blank"
-        tooltip="Figma"
-      >
-        <Icon icon={IconBrandFigma} />
-      </Link>
-    )}
-    {uiKit.storybook && (
-      <Link
-        aria-label="Storybook"
-        href={uiKit.storybook}
-        target="_blank"
-        tooltip="Storybook"
-      >
-        <Icon icon={IconBrandStorybook} />
-      </Link>
+  <HStack gap={1} justify="center">
+    {resources.map(({ icon, key, label }) =>
+      uiKit[key] ? (
+        <Link
+          aria-label={label}
+          href={uiKit[key]}
+          key={key}
+          target="_blank"
+          tooltip={label}
+        >
+          <Icon icon={icon} />
+        </Link>
+      ) : (
+        <Tooltip content={label}>
+          <Icon icon={icon} xstyle={styles.disabled} />
+        </Tooltip>
+      ),
     )}
   </HStack>
 );

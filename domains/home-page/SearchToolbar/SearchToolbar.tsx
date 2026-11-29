@@ -57,6 +57,15 @@ export const SearchToolbar = (props: SearchToolbarProps) => {
 
   return (
     <HStack gap={2} justify="center" wrap="wrap" {...props}>
+      <FrameworkSelector
+        hasClear
+        isLabelHidden
+        label="Framework"
+        onChange={onFrameworkChange}
+        placeholder="Any framework"
+        value={framework ?? null}
+        width={160}
+      />
       <Selector<SortingOption>
         isLabelHidden
         label="Sort"
@@ -67,15 +76,6 @@ export const SearchToolbar = (props: SearchToolbarProps) => {
           <SelectorOption icon={IconFilter2} label={option.label} />
         )}
         value={sorting}
-      />
-      <FrameworkSelector
-        hasClear
-        isLabelHidden
-        label="Framework"
-        onChange={onFrameworkChange}
-        placeholder="Any framework"
-        value={framework ?? null}
-        width={160}
       />
       <SegmentedControl
         label="Select view option"
