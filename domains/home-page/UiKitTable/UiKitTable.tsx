@@ -20,9 +20,6 @@ import { uiKitTableRenderFrameworksCell } from "./uiKitTableRenderFrameworksCell
 import { uiKitTableRenderResourcesCell } from "./uiKitTableRenderResourcesCell";
 
 const styles = stylex.create({
-  homepageLink: {
-    display: "inline",
-  },
   styledIcon: {
     display: "inline-block",
   },
@@ -33,7 +30,7 @@ const columns: TableColumn<UiKit>[] = [
     header: "Name",
     key: "name",
     renderCell: (uiKit) => (
-      <Link href={uiKit.homepage} target="_blank" xstyle={styles.homepageLink}>
+      <Link href={uiKit.homepage} target="_blank">
         {uiKit.name}
       </Link>
     ),
