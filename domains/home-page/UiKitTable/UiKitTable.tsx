@@ -1,11 +1,9 @@
 import {
-  HStack,
   Icon,
   Link,
   pixel,
   Table,
   type TableColumn,
-  Tooltip,
   usePowerSearchConfig,
   useTableFiltering,
   useTableStickyColumns,
@@ -14,18 +12,15 @@ import { type StyleXStyles } from "@stylexjs/stylex";
 import * as stylex from "@stylexjs/stylex";
 import { IconCheck } from "@tabler/icons-react";
 
-import { Framework, frameworkIcons, useFramework } from "../../framework";
+import { Framework, useFramework } from "../../framework";
 import type { UiKit } from "../../ui-kit";
 
+import {
+  uiKitTableRenderFrameworksCell
+} from "./uiKitTableRenderFrameworksCell";
 import { uiKitTableRenderResourcesCell } from "./uiKitTableRenderResourcesCell";
 
 const styles = stylex.create({
-  frameworkIcon: {
-    flexShrink: 0,
-  },
-  frameworkIconDisabled: {
-    opacity: 0.2,
-  },
   homepageLink: {
     display: "inline",
   },
@@ -56,26 +51,7 @@ const columns: TableColumn<UiKit>[] = [
     filter: "frameworks",
     header: "Frameworks",
     key: "frameworks",
-    renderCell: (uiKit) => (
-      <HStack gap={1} justify="center">
-        {Object.values(Framework).map((framework) => {
-          const Icon = frameworkIcons[framework];
-
-          const supported = uiKit.frameworks?.includes(framework);
-
-          return (
-            <Tooltip content={framework} key={framework}>
-              <Icon
-                {...stylex.props(
-                  styles.frameworkIcon,
-                  !supported && styles.frameworkIconDisabled,
-                )}
-              />
-            </Tooltip>
-          );
-        })}
-      </HStack>
-    ),
+    renderCell: uiKitTableRenderFrameworksCell,
     width: pixel(160),
   },
   {
