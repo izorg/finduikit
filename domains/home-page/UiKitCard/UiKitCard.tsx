@@ -1,12 +1,11 @@
 import "linkify-plugin-mention";
 
-import { Card, Divider, Heading, Link, Text, VStack } from "@astryxdesign/core";
+import { Card, Divider, Heading, Link, VStack } from "@astryxdesign/core";
 import * as stylex from "@stylexjs/stylex";
-import Linkify from "linkify-react";
-import type { IntermediateRepresentation } from "linkifyjs";
 
 import type { UiKit } from "../../ui-kit";
 
+import { UiKitCardDescription } from "./UiKitCardDescription";
 import { UiKitCardImage } from "./UiKitCardImage";
 import { UiKitCardResources } from "./UiKitCardResources";
 
@@ -18,12 +17,6 @@ const styles = stylex.create({
     flex: "1",
   },
 });
-
-const renderLink = ({ attributes, content }: IntermediateRepresentation) => (
-  <Link hasUnderline rel="noreferrer" target="_blank" {...attributes}>
-    {content}
-  </Link>
-);
 
 type UiKitCardProps = {
   uiKit: UiKit;
@@ -45,19 +38,9 @@ export const UiKitCard = ({ uiKit }: UiKitCardProps) => {
           </Link>
         </Heading>
         <UiKitCardImage uiKit={uiKit} />
-        <Text as="p" {...stylex.props(styles.description)}>
-          <Linkify
-            options={{
-              defaultProtocol: "https",
-              formatHref: {
-                mention: (href) => `https://github.com${href}`,
-              },
-              render: renderLink,
-            }}
-          >
-            {uiKit.description}
-          </Linkify>
-        </Text>
+        <UiKitCardDescription xstyle={styles.description}>
+          {uiKit.description}
+        </UiKitCardDescription>
         <Divider />
         <UiKitCardResources uiKit={uiKit} />
       </VStack>
