@@ -52,7 +52,7 @@ const columns: TableColumn<UiKit>[] = [
     header: "Frameworks",
     key: "frameworks",
     renderCell: uiKitTableRenderFrameworksCell,
-    width: pixel(160),
+    width: pixel(140),
   },
   {
     align: "center",

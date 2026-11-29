@@ -1,4 +1,4 @@
-import { HStack, Tooltip } from "@astryxdesign/core";
+import { HStack, Icon, Tooltip } from "@astryxdesign/core";
 import * as stylex from "@stylexjs/stylex";
 
 import { Framework, frameworkIcons } from "../../framework";
@@ -15,21 +15,17 @@ const styles = stylex.create({
 
 export const uiKitTableRenderFrameworksCell = (uiKit: UiKit) => (
   <HStack gap={1} justify="center">
-    {Object.values(Framework).map((framework) => {
-      const Icon = frameworkIcons[framework];
-
-      const supported = uiKit.frameworks?.includes(framework);
-
-      return (
-        <Tooltip content={framework} key={framework}>
-          <Icon
-            {...stylex.props(
-              styles.frameworkIcon,
-              !supported && styles.frameworkIconDisabled,
-            )}
-          />
-        </Tooltip>
-      );
-    })}
+    {Object.values(Framework).map((framework) => (
+      <Tooltip content={framework} key={framework}>
+        <Icon
+          {...stylex.props(
+            styles.frameworkIcon,
+            !uiKit.frameworks?.includes(framework) &&
+              styles.frameworkIconDisabled,
+          )}
+          icon={frameworkIcons[framework]}
+        />
+      </Tooltip>
+    ))}
   </HStack>
 );
