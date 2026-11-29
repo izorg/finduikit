@@ -7,6 +7,7 @@ import {
   usePowerSearchConfig,
   useTableFiltering,
   useTableStickyColumns,
+  VisuallyHidden,
 } from "@astryxdesign/core";
 import { type StyleXStyles } from "@stylexjs/stylex";
 import * as stylex from "@stylexjs/stylex";
@@ -15,9 +16,7 @@ import { IconCheck } from "@tabler/icons-react";
 import { Framework, useFramework } from "../../framework";
 import type { UiKit } from "../../ui-kit";
 
-import {
-  uiKitTableRenderFrameworksCell
-} from "./uiKitTableRenderFrameworksCell";
+import { uiKitTableRenderFrameworksCell } from "./uiKitTableRenderFrameworksCell";
 import { uiKitTableRenderResourcesCell } from "./uiKitTableRenderResourcesCell";
 
 const styles = stylex.create({
@@ -59,7 +58,14 @@ const columns: TableColumn<UiKit>[] = [
     header: "Styled",
     key: "styled",
     renderCell: (uiKit) =>
-      !uiKit.unstyled && <Icon icon={IconCheck} xstyle={styles.styledIcon} />,
+      uiKit.unstyled ? (
+        <VisuallyHidden>Unstyled</VisuallyHidden>
+      ) : (
+        <>
+          <Icon icon={IconCheck} xstyle={styles.styledIcon} />
+          <VisuallyHidden>Styled</VisuallyHidden>
+        </>
+      ),
     width: pixel(100),
   },
   {

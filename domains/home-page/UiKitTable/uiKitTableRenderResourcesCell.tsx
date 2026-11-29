@@ -5,19 +5,39 @@ import type { UiKit } from "../../ui-kit";
 
 export const uiKitTableRenderResourcesCell = (uiKit: UiKit) => (
   <HStack gap={1}>
-    <Link href={uiKit.homepage} target="_blank" tooltip="Homepage">
+    <Link
+      aria-label="Homepage"
+      href={uiKit.homepage}
+      target="_blank"
+      tooltip="Homepage"
+    >
       <Icon icon={IconWorld} />
     </Link>
-    <Link href={uiKit.repository} target="_blank" tooltip="GitHub">
+    <Link
+      aria-label="GitHub"
+      href={uiKit.repository}
+      target="_blank"
+      tooltip="GitHub"
+    >
       <Icon icon={IconBrandGithub} />
     </Link>
     {uiKit.figma && (
-      <Link href={uiKit.figma} target="_blank" tooltip="Figma">
+      <Link
+        aria-label="Figma"
+        href={uiKit.figma}
+        target="_blank"
+        tooltip="Figma"
+      >
         <Icon icon={IconBrandFigma} />
       </Link>
     )}
     {uiKit.storybook && (
-      <Link href={uiKit.storybook} target="_blank" tooltip="Storybook">
+      <Link
+        aria-label="Storybook"
+        href={uiKit.storybook}
+        target="_blank"
+        tooltip="Storybook"
+      >
         <Icon icon={IconBrandStorybook} />
       </Link>
     )}
