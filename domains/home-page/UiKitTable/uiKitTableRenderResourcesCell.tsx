@@ -6,9 +6,9 @@ import {
   IconBrandStorybook,
   IconWorld,
 } from "@tabler/icons-react";
+import type { ComponentProps, ComponentType } from "react";
 
 import type { UiKit } from "../../ui-kit";
-import type { ComponentProps, ComponentType } from "react";
 
 const styles = stylex.create({
   disabled: {
@@ -57,7 +57,7 @@ export const uiKitTableRenderResourcesCell = (uiKit: UiKit) => (
           <Icon icon={icon} />
         </Link>
       ) : (
-        <Tooltip content={label}>
+        <Tooltip content={label} key={key}>
           <Icon icon={icon} xstyle={styles.disabled} />
         </Tooltip>
       ),
