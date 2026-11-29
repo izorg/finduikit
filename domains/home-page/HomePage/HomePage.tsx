@@ -28,10 +28,12 @@ const styles = stylex.create({
     paddingInline: spacingVars["--spacing-4"],
   },
   footer: {
-    marginTop: spacingVars["--spacing-8"],
+    marginBlockEnd: spacingVars["--spacing-4"],
+    marginBlockStart: spacingVars["--spacing-8"],
   },
   header: {
-    marginBottom: spacingVars["--spacing-8"],
+    marginBlockEnd: spacingVars["--spacing-8"],
+    marginBlockStart: spacingVars["--spacing-4"],
   },
 });
 
