@@ -25,8 +25,8 @@
     "update-ui-kits": "node --env-file-if-exists=.env.local --import=tsx --import=@nodejs-loaders/css-module domains/ui-kit/scripts/update-ui-kits.ts"
   },
   "dependencies": {
-    "@astryxdesign/core": "0.7.18",
-    "@astryxdesign/theme-neutral": "0.7.18",
+    "@astryxdesign/core": "0.7.19",
+    "@astryxdesign/theme-neutral": "0.7.19",
     "@mdi/js": "7.4.47",
     "@next/third-parties": "16.5.0",
     "@radix-ui/themes": "3.3.0",
@@ -41,10 +41,10 @@
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "simple-icons": "16.39.0"
+    "simple-icons": "16.40.0"
   },
   "devDependencies": {
-    "@astryxdesign/cli": "0.7.18",
+    "@astryxdesign/cli": "0.7.19",
     "@eslint/css": "2.0.1",
     "@eslint/js": "10.0.1",
     "@eslint/json": "2.1.2",
@@ -52,7 +52,7 @@
     "@graphql-codegen/cli": "8.0.0",
     "@graphql-codegen/near-operation-file-preset": "6.0.2",
     "@graphql-codegen/typescript": "7.0.1",
-    "@graphql-codegen/typescript-operations": "7.0.3",
+    "@graphql-codegen/typescript-operations": "7.0.4",
     "@next/eslint-plugin-next": "16.5.0",
     "@nodejs-loaders/css-module": "1.2.1",
     "@prettier/plugin-xml": "3.4.2",
@@ -79,8 +79,8 @@
     "firebase-tools": "15.38.1",
     "globals": "17.15.0",
     "graphql": "17.1.0",
-    "knip": "6.51.1",
-    "node-html-parser": "9.0.10",
+    "knip": "6.53.0",
+    "node-html-parser": "9.0.14",
     "oxlint": "1.96.0",
     "postcss": "8.5.34",
     "prettier": "3.10.2",
