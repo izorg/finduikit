@@ -1,18 +1,22 @@
 ai:
   - type: MCP
-    url: https://cozy-ui.solo.engineer/docs/mcp/
-description: "Cozy UI is an open-source (MIT) set of 42 chunky, toy-like React
-  components for shadcn/ui and game UI: buttons you can press, a built-in game
-  kit (inventory with drag and drop, character sheet, collectible cards, world
-  map and minimap, shop and wallet, perks, skill tree), five palettes, Liquid
-  Glass, springy motion and a full data table. Built on Radix UI and Tailwind
-  CSS v4, installed with the shadcn CLI."
+    url: https://framework.solo.engineer/cozy-ui/docs/mcp/
+description: "Cozy UI is an open-source (MIT) UI kit of 85 chunky, toy-like
+  React components across 2D apps, games, simulations, and 3D / VR / AR (Cozy
+  Spatial on React Three Fiber and WebXR): buttons you can press, a built-in
+  Game Kit (GameShell, inventory, character sheet, collectible cards, world map,
+  shop, perks, skill tree, quests, farming, crafting, dialogue), simulation
+  controls (Knob, Gauge, StatusIndicator, TimeSeriesChart), spatial controls
+  (SpatialButton, SpatialLabel, SpatialPanel, SpatialGauge), procedural Web
+  Audio UI sound, five palettes, Liquid Glass, springy motion and a full data
+  table. Built on Radix UI and Tailwind CSS v4, installed with npm or the shadcn
+  GitHub Registry."
 frameworks:
   - React
-homepage: https://cozy-ui.solo.engineer/
+homepage: https://framework.solo.engineer/cozy-ui/
 image:
   fit: cover
-  src: https://cozy-ui.solo.engineer/og.png
+  src: https://framework.solo.engineer/cozy-ui/og.png
 name: Cozy UI
-repository: https://github.com/0xtrou/cozy-ui
+repository: https://github.com/Cozy-UI-Framework/cozy-ui
 styling: Tailwind CSS
