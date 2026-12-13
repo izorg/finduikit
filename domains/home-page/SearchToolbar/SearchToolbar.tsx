@@ -1,15 +1,10 @@
-import {
-  HStack,
-  SegmentedControl,
-  SegmentedControlItem,
-} from "@astryxdesign/core";
+import { HStack } from "@astryxdesign/core";
 import type { StyleXStyles } from "@stylexjs/stylex";
 
 import { Framework, FrameworkSelector, useFramework } from "../../framework";
-import { useUiKitView } from "../../ui-kit";
-import { UiKitView } from "../../ui-kit/UiKitView";
 
 import { SortingSelector } from "./SortingSelector";
+import { ViewSegmentedControl } from "./ViewSegmentedControl";
 
 type SearchToolbarProps = {
   xstyle?: StyleXStyles;
@@ -17,7 +12,6 @@ type SearchToolbarProps = {
 
 export const SearchToolbar = (props: SearchToolbarProps) => {
   const { framework, setFramework } = useFramework();
-  const { setUiKitView, uiKitView } = useUiKitView();
 
   const onFrameworkChange = (value: null | string) => {
     const framework = Object.values(Framework).find(
@@ -25,12 +19,6 @@ export const SearchToolbar = (props: SearchToolbarProps) => {
     );
 
     setFramework(framework);
-  };
-
-  const onUiKitViewChange = (value: string) => {
-    const view = Object.values(UiKitView).find((option) => option === value);
-
-    setUiKitView(view ?? UiKitView.Grid);
   };
 
   return (
@@ -45,14 +33,7 @@ export const SearchToolbar = (props: SearchToolbarProps) => {
         width={160}
       />
       <SortingSelector />
-      <SegmentedControl
-        label="Select view option"
-        onChange={onUiKitViewChange}
-        value={uiKitView}
-      >
-        <SegmentedControlItem label="Grid" value="grid" />
-        <SegmentedControlItem label="Table" value="table" />
-      </SegmentedControl>
+      <ViewSegmentedControl />
     </HStack>
   );
 };

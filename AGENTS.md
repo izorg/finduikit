@@ -1,7 +1,5 @@
 # AGENTS.md
 
-Use `@mdi/js` for icon sources. Prefer `@mdi/js` icons over emojis. Use `SvgIcon` component for icons.
-
 The production version of this repository is located on https://finduikit.com.
 
 <!-- ASTRYX:START -->
