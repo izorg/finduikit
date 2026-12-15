@@ -25,7 +25,6 @@ Built with:
 | [Angular Primitives](https://angularprimitives.com/)                                       |          [GitHub](https://github.com/ng-primitives/ng-primitives)           |
 | [Ant Design](https://ant.design/)                                                          |             [GitHub](https://github.com/ant-design/ant-design)              |
 | [Ant Design Vue](https://antdv.com/)                                                       |          [GitHub](https://github.com/vueComponent/ant-design-vue)           |
-| [Apps SDK UI](https://openai.github.io/apps-sdk-ui/)                                       |               [GitHub](https://github.com/openai/apps-sdk-ui)               |
 | [Ariakit](https://ariakit.org/)                                                            |                [GitHub](https://github.com/ariakit/ariakit)                 |
 | [Ark UI](https://ark-ui.com/)                                                              |                 [GitHub](https://github.com/chakra-ui/ark)                  |
 | [Astryx](https://astryx.atmeta.com/)                                                       |                [GitHub](https://github.com/facebook/astryx)                 |
@@ -79,7 +78,6 @@ Built with:
 | [GOV.UK Frontend](https://design-system.service.gov.uk/)                                   |            [GitHub](https://github.com/alphagov/govuk-frontend)             |
 | [Gravity UI](https://gravity-ui.com/)                                                      |                [GitHub](https://github.com/gravity-ui/uikit)                |
 | [Grommet](https://v2.grommet.io/)                                                          |                [GitHub](https://github.com/grommet/grommet)                 |
-| [Headless UI](https://headlessui.com/)                                                     |            [GitHub](https://github.com/tailwindlabs/headlessui)             |
 | [Helsinki Design System](https://hds.hel.fi/)                                              |    [GitHub](https://github.com/City-of-Helsinki/helsinki-design-system)     |
 | [HeroUI](https://heroui.com/)                                                              |               [GitHub](https://github.com/heroui-inc/heroui)                |
 | [Instructure UI](https://instructure.design/)                                              |           [GitHub](https://github.com/instructure/instructure-ui)           |
@@ -120,7 +118,6 @@ Built with:
 | [Playbook](https://playbook.powerapp.cloud/)                                               |               [GitHub](https://github.com/powerhome/playbook)               |
 | [Porsche](https://designsystem.porsche.com/)                                               |  [GitHub](https://github.com/porsche-design-system/porsche-design-system)   |
 | [Preline UI](https://preline.co/)                                                          |           [GitHub](https://github.com/htmlstreamofficial/preline)           |
-| [Priceline](https://priceline.github.io/design-system/)                                    |            [GitHub](https://github.com/priceline/design-system)             |
 | [PrimeNG](https://primeng.org/)                                                            |               [GitHub](https://github.com/primefaces/primeng)               |
 | [Primer React](https://primer.style/product/getting-started/react/)                        |                  [GitHub](https://github.com/primer/react)                  |
 | [PrimeReact](https://primereact.org/)                                                      |             [GitHub](https://github.com/primefaces/primereact)              |
