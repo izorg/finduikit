@@ -41,6 +41,7 @@ Built with:
 | [Bold](https://bold.bridge.ufsc.br/)                                                       |             [GitHub](https://github.com/laboratoriobridge/bold)             |
 | [Boostrap](https://getbootstrap.com/)                                                      |                 [GitHub](https://github.com/twbs/bootstrap)                 |
 | [BootstrapVueNext](https://bootstrap-vue-next.github.io/bootstrap-vue-next/)               |     [GitHub](https://github.com/bootstrap-vue-next/bootstrap-vue-next)      |
+| [Bound UI](https://boundui.com/)                                                           |                [GitHub](https://github.com/agambon/bound-ui)                |
 | [Braid](https://seek-oss.github.io/braid-design-system)                                    |          [GitHub](https://github.com/seek-oss/braid-design-system)          |
 | [Buefy](https://buefy.org/)                                                                |                  [GitHub](https://github.com/buefy/buefy)                   |
 | [Bulma](https://bulma.io/)                                                                 |                  [GitHub](https://github.com/jgthms/bulma)                  |
