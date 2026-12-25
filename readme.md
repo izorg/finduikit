@@ -6,10 +6,11 @@ The searchable interface allows filtering and comparison of UI libraries based o
 
 Built with:
 
-- React
-- TypeScript
-- Radix UI for components
-- GitHub API integration for repository data
+- Next.js (App Router), React, and TypeScript
+- Astryx for UI components and StyleX for styling
+- GitHub GraphQL API for repository data
+- Cloud Firestore for storing UI kit data
+- Sentry for error tracking
 
 ## UI Kits
 
