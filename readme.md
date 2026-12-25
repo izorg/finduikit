@@ -61,7 +61,6 @@ Built with:
 | [Coinbase Design System](https://cds.coinbase.com/)                                        |                  [GitHub](https://github.com/coinbase/cds)                  |
 | [commercetools UI Kit](https://uikit.commercetools.com/)                                   |              [GitHub](https://github.com/commercetools/ui-kit)              |
 | [coss ui](https://coss.com/ui/docs)                                                        |                   [GitHub](https://github.com/cosscom/ui)                   |
-| [Cozy UI](https://framework.solo.engineer/cozy-ui/)                                        |           [GitHub](https://github.com/Cozy-UI-Framework/cozy-ui)            |
 | [daisyUI](https://daisyui.com/)                                                            |                [GitHub](https://github.com/saadeghi/daisyui)                |
 | [dotUI](https://dotui.org/)                                                                |                 [GitHub](https://github.com/mehdibha/dotui)                 |
 | [Elastic UI](https://eui.elastic.co/)                                                      |                  [GitHub](https://github.com/elastic/eui)                   |
@@ -75,6 +74,7 @@ Built with:
 | [Forma 36](https://f36.contentful.com/)                                                    |              [GitHub](https://github.com/contentful/forma-36)               |
 | [Garden](https://garden.zendesk.com/)                                                      |         [GitHub](https://github.com/zendeskgarden/react-components)         |
 | [gluestack-ui](https://gluestack.io/)                                                      |             [GitHub](https://github.com/gluestack/gluestack-ui)             |
+| [Goozz UI](https://www.goozz.io/)                                                          |               [GitHub](https://github.com/goozz-ui/goozz-ui)                |
 | [GOV.UK Frontend](https://design-system.service.gov.uk/)                                   |            [GitHub](https://github.com/alphagov/govuk-frontend)             |
 | [Gravity UI](https://gravity-ui.com/)                                                      |                [GitHub](https://github.com/gravity-ui/uikit)                |
 | [Grommet](https://v2.grommet.io/)                                                          |                [GitHub](https://github.com/grommet/grommet)                 |
