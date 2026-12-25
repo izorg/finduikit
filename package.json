@@ -18,11 +18,11 @@
     "dev-firebase": "firebase emulators:start --export-on-exit --import=.firebase",
     "dev-next": "next dev",
     "format": "prettier --cache --ignore-unknown --write .",
-    "generate-json-schema": "node --import=tsx --import=@nodejs-loaders/css-module domains/ui-kit/scripts/generate-json-schema.ts",
+    "generate-json-schema": "node --import=tsx domains/ui-kit/scripts/generate-json-schema.ts",
     "graphql-codegen": "node --env-file-if-exists=.env.local node_modules/@graphql-codegen/cli/esm/bin.js",
     "next-typegen": "next typegen",
     "start": "next start",
-    "update-ui-kits": "node --env-file-if-exists=.env.local --import=tsx --import=@nodejs-loaders/css-module domains/ui-kit/scripts/update-ui-kits.ts"
+    "update-ui-kits": "node --env-file-if-exists=.env.local --import=tsx domains/ui-kit/scripts/update-ui-kits.ts"
   },
   "dependencies": {
     "@astryxdesign/core": "0.7.35",
@@ -54,7 +54,6 @@
     "@graphql-codegen/typescript": "7.0.2",
     "@graphql-codegen/typescript-operations": "7.0.5",
     "@next/eslint-plugin-next": "16.5.3",
-    "@nodejs-loaders/css-module": "1.2.1",
     "@prettier/plugin-xml": "3.4.2",
     "@stylexjs/babel-plugin": "0.19.2",
     "@stylexjs/eslint-plugin": "0.19.2",
@@ -86,7 +85,6 @@
     "postcss": "8.5.35",
     "prettier": "3.10.3",
     "tsx": "4.23.16",
-    "type-fest": "6.0.3",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "8.77.0",
     "yaml": "2.9.1",

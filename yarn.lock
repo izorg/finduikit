@@ -3365,32 +3365,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nodejs-loaders/chain-utils@npm:^1.1.1":
-  version: 1.1.1
-  resolution: "@nodejs-loaders/chain-utils@npm:1.1.1"
-  checksum: 10c0/a979a8ab024f022ce7cf5eda5190c7b70e8a626d584595508c03065b336f20601818c6edc26c7547e45af7818ac67a40c2ddcb44a222b74a56e35571bd2f2e7c
-  languageName: node
-  linkType: hard
-
-"@nodejs-loaders/css-module@npm:1.2.1":
-  version: 1.2.1
-  resolution: "@nodejs-loaders/css-module@npm:1.2.1"
-  dependencies:
-    "@nodejs-loaders/chain-utils": "npm:^1.1.1"
-    "@nodejs-loaders/parse-filename": "npm:1.0.0"
-  peerDependencies:
-    postcss: ~8.4.38
-  checksum: 10c0/fd0a4e5692bd06c05ec431bd29b8dade8ec3f48bc80e1fa569e51eec2aeaafeda8bcdfb0710bf1b329963fa0913848f5d8b20a9ea8eb03cf16d8c32e3e5f2454
-  languageName: node
-  linkType: hard
-
-"@nodejs-loaders/parse-filename@npm:1.0.0":
-  version: 1.0.0
-  resolution: "@nodejs-loaders/parse-filename@npm:1.0.0"
-  checksum: 10c0/54a52e8a67975d18d5b09706521395367cadaff60c84da3a3419597085e6ba97762f85f14c7d588f040e22c2181c5a5b19de1f0e020ecd93e4c45e55e3cf8b32
-  languageName: node
-  linkType: hard
-
 "@nodelib/fs.scandir@npm:2.1.5":
   version: 2.1.5
   resolution: "@nodelib/fs.scandir@npm:2.1.5"
@@ -9582,7 +9556,6 @@ __metadata:
     "@mdi/js": "npm:7.4.47"
     "@next/eslint-plugin-next": "npm:16.5.3"
     "@next/third-parties": "npm:16.5.3"
-    "@nodejs-loaders/css-module": "npm:1.2.1"
     "@prettier/plugin-xml": "npm:3.4.2"
     "@radix-ui/themes": "npm:3.3.0"
     "@sentry/nextjs": "npm:11.29.0"
@@ -9627,7 +9600,6 @@ __metadata:
     react-dom: "npm:19.3.1"
     simple-icons: "npm:16.41.0"
     tsx: "npm:4.23.16"
-    type-fest: "npm:6.0.3"
     typescript: "npm:@typescript/typescript6@6.0.2"
     typescript-eslint: "npm:8.77.0"
     yaml: "npm:2.9.1"
@@ -15040,13 +15012,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tagged-tag@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "tagged-tag@npm:1.0.0"
-  checksum: 10c0/91d25c9ffb86a91f20522cefb2cbec9b64caa1febe27ad0df52f08993ff60888022d771e868e6416cf2e72dab68449d2139e8709ba009b74c6c7ecd4000048d1
-  languageName: node
-  linkType: hard
-
 "tar-stream@npm:^3.0.0":
   version: 3.3.0
   resolution: "tar-stream@npm:3.3.0"
@@ -15300,15 +15265,6 @@ __metadata:
   dependencies:
     prelude-ls: "npm:^1.2.1"
   checksum: 10c0/7b3fd0ed43891e2080bf0c5c504b418fbb3e5c7b9708d3d015037ba2e6323a28152ec163bcb65212741fa5d2022e3075ac3c76440dbd344c9035f818e8ecee58
-  languageName: node
-  linkType: hard
-
-"type-fest@npm:6.0.3":
-  version: 6.0.3
-  resolution: "type-fest@npm:6.0.3"
-  dependencies:
-    tagged-tag: "npm:^1.0.0"
-  checksum: 10c0/f02b2cf35ac3ed1ad23cb567d24da4275a30500dd47ceb84c529392834f5dfa84b75926b8db73a7f9e929335a16c5c65c27a0dce2c1ed9c331af4e265f0259b2
   languageName: node
   linkType: hard
 
