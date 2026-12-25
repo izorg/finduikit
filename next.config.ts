@@ -45,9 +45,6 @@ const sentryBuildOptions: SentryBuildOptions = {
   org: "viacheslav",
   project: "finduikit",
   silent: true,
-  sourcemaps: {
-    deleteSourcemapsAfterUpload: true,
-  },
   telemetry: false,
   widenClientFileUpload: true,
 };

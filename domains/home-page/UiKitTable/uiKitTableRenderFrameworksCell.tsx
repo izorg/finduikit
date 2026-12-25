@@ -21,8 +21,7 @@ export const uiKitTableRenderFrameworksCell = (uiKit: UiKit) =>
           <Icon
             {...stylex.props(
               styles.icon,
-              !uiKit.frameworks?.includes(framework) &&
-                styles.disabled,
+              !uiKit.frameworks?.includes(framework) && styles.disabled,
             )}
             icon={frameworkIcons[framework]}
           />

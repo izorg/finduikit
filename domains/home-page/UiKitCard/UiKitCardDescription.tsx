@@ -10,7 +10,7 @@ const renderLink = ({ attributes, content }: IntermediateRepresentation) => (
   </Link>
 );
 
-export const UiKitCardDescription = ({ children, ...props}: TextProps) => {
+export const UiKitCardDescription = ({ children, ...props }: TextProps) => {
   return (
     <Text as="p" {...props}>
       <Linkify
