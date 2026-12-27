@@ -12,9 +12,12 @@ import {
 import { type StyleXStyles } from "@stylexjs/stylex";
 import * as stylex from "@stylexjs/stylex";
 import { IconCheck } from "@tabler/icons-react";
+import { Fragment } from "react";
 
 import { Framework, useFramework } from "../../framework";
+import { stylingLinks } from "../../styling";
 import type { UiKit } from "../../ui-kit";
+import { webComponentsLinks } from "../../web-components";
 
 import { uiKitTableRenderFrameworksCell } from "./uiKitTableRenderFrameworksCell";
 import { uiKitTableRenderResourcesCell } from "./uiKitTableRenderResourcesCell";
@@ -69,7 +72,16 @@ const columns: TableColumn<UiKit>[] = [
   {
     header: "Styling",
     key: "styling",
-    renderCell: (uiKit) => uiKit.styling && [uiKit.styling].flat().join(", "),
+    renderCell: (uiKit) =>
+      uiKit.styling &&
+      [uiKit.styling].flat().map((styling, index) => (
+        <Fragment key={styling}>
+          {index > 0 && ", "}
+          <Link href={stylingLinks[styling]} target="_blank">
+            {styling}
+          </Link>
+        </Fragment>
+      )),
     width: pixel(200),
   },
   {
@@ -81,7 +93,12 @@ const columns: TableColumn<UiKit>[] = [
   {
     header: "Web Components",
     key: "webComponents",
-    renderCell: (uiKit) => uiKit.webComponents,
+    renderCell: ({ webComponents }) =>
+      webComponents && (
+        <Link href={webComponentsLinks[webComponents]} target="_blank">
+          {webComponents}
+        </Link>
+      ),
     width: pixel(160),
   },
 ];
