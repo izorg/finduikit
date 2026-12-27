@@ -39,7 +39,7 @@ export const getUiKitFileEntries = () => {
   return globalThis.uiKitFileEntries;
 };
 
-export const getUiKitFileDataEntriesFromFiles = () => {
+const getUiKitFileDataEntriesFromFiles = () => {
   if (
     !globalThis.uiKitFileDataEntries ||
     process.env.NODE_ENV === "development"
