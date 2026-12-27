@@ -87,7 +87,15 @@ const columns: TableColumn<UiKit>[] = [
   {
     header: "AI",
     key: "ai",
-    renderCell: (uiKit) => uiKit.ai?.map((ai) => ai.type).join(", "),
+    renderCell: (uiKit) =>
+      uiKit.ai?.map((ai, index) => (
+        <Fragment key={ai.type}>
+          {index > 0 && ", "}
+          <Link href={ai.url} target="_blank">
+            {ai.type}
+          </Link>
+        </Fragment>
+      )),
     width: pixel(200),
   },
   {
