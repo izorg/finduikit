@@ -1,7 +1,7 @@
-import { HStack, Icon, Tooltip } from "@astryxdesign/core";
+import { HStack, Icon, Link } from "@astryxdesign/core";
 import * as stylex from "@stylexjs/stylex";
 
-import { Framework, frameworkIcons } from "../../framework";
+import { Framework, frameworkIcons, frameworkLinks } from "../../framework";
 import type { UiKit } from "../../ui-kit";
 
 const styles = stylex.create({
@@ -17,7 +17,13 @@ export const uiKitTableRenderFrameworksCell = (uiKit: UiKit) =>
   uiKit.frameworks && uiKit.frameworks.length > 0 ? (
     <HStack gap={1} justify="center">
       {Object.values(Framework).map((framework) => (
-        <Tooltip content={framework} key={framework}>
+        <Link
+          aria-label={framework}
+          href={frameworkLinks[framework]}
+          key={framework}
+          target="_blank"
+          tooltip={framework}
+        >
           <Icon
             {...stylex.props(
               styles.icon,
@@ -25,7 +31,7 @@ export const uiKitTableRenderFrameworksCell = (uiKit: UiKit) =>
             )}
             icon={frameworkIcons[framework]}
           />
-        </Tooltip>
+        </Link>
       ))}
     </HStack>
   ) : null;
