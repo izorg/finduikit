@@ -56,7 +56,7 @@ Built with:
 | [Chakra UI](https://chakra-ui.com/)                                                        |              [GitHub](https://github.com/chakra-ui/chakra-ui)               |
 | [Circuit UI](https://circuit.sumup.com/)                                                   |              [GitHub](https://github.com/sumup-oss/circuit-ui)              |
 | [Clarity](https://clarity.design/)                                                         |           [GitHub](https://github.com/vmware-clarity/ng-clarity)            |
-| [clio.css](https://surfine.github.io/clio.css/)                                            |                [GitHub](https://github.com/surfine/clio.css)                |
+| [clio.css](https://clio-css.aaronlau.me/)                                                  |                [GitHub](https://github.com/surfine/clio.css)                |
 | [Cloudscape](https://cloudscape.design/)                                                   |          [GitHub](https://github.com/cloudscape-design/components)          |
 | [Codex](https://doc.wikimedia.org/codex/latest/)                                           |             [GitHub](https://github.com/wikimedia/design-codex)             |
 | [Coinbase Design System](https://cds.coinbase.com/)                                        |                  [GitHub](https://github.com/coinbase/cds)                  |
@@ -95,7 +95,7 @@ Built with:
 | [LeafyGreen UI](https://www.mongodb.design/)                                               |             [GitHub](https://github.com/mongodb/leafygreen-ui)              |
 | [Lightning Web Components](https://lwc.dev/)                                               |                 [GitHub](https://github.com/salesforce/lwc)                 |
 | [Lion](https://lion.js.org/)                                                               |                 [GitHub](https://github.com/ing-bank/lion)                  |
-| [M3 Svelte](https://ktibow.github.io/m3-svelte/)                                           |                [GitHub](https://github.com/KTibow/m3-svelte)                |
+| [M3 Svelte](https://kendell.dev/m3-svelte/)                                                |                [GitHub](https://github.com/KTibow/m3-svelte)                |
 | [M3E](https://matraic.github.io/m3e/)                                                      |                  [GitHub](https://github.com/matraic/m3e)                   |
 | [Magic UI](https://magicui.design/)                                                        |             [GitHub](https://github.com/magicuidesign/magicui)              |
 | [Mantine](https://mantine.dev)                                                             |               [GitHub](https://github.com/mantinedev/mantine)               |
