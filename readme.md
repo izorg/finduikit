@@ -28,7 +28,7 @@ Built with:
 | [Ant Design Vue](https://antdv.com/)                                                       |          [GitHub](https://github.com/vueComponent/ant-design-vue)           |
 | [Ariakit](https://ariakit.org/)                                                            |                [GitHub](https://github.com/ariakit/ariakit)                 |
 | [Ark UI](https://ark-ui.com/)                                                              |                 [GitHub](https://github.com/chakra-ui/ark)                  |
-| [Astryx](https://astryx.atmeta.com/)                                                       |                [GitHub](https://github.com/facebook/astryx)                 |
+| [Astryx](https://astryx.atmeta.com/)                                                       |                  [GitHub](https://github.com/meta/astryx)                   |
 | [Base UI](https://base-ui.com/)                                                            |                  [GitHub](https://github.com/mui/base-ui)                   |
 | [Basecoat](https://basecoatui.com/)                                                        |               [GitHub](https://github.com/hunvreus/basecoat)                |
 | [Bento DS](https://www.bento-ds.com/)                                                      |           [GitHub](https://github.com/buildo/bento-design-system)           |
@@ -62,6 +62,7 @@ Built with:
 | [Coinbase Design System](https://cds.coinbase.com/)                                        |                  [GitHub](https://github.com/coinbase/cds)                  |
 | [commercetools UI Kit](https://uikit.commercetools.com/)                                   |              [GitHub](https://github.com/commercetools/ui-kit)              |
 | [coss ui](https://coss.com/ui/docs)                                                        |                   [GitHub](https://github.com/cosscom/ui)                   |
+| [Crayons](https://crayons.questionable.services/)                                          |              [GitHub](https://github.com/elithrar/crayons.css)              |
 | [daisyUI](https://daisyui.com/)                                                            |                [GitHub](https://github.com/saadeghi/daisyui)                |
 | [dotUI](https://dotui.org/)                                                                |                 [GitHub](https://github.com/mehdibha/dotui)                 |
 | [Elastic UI](https://eui.elastic.co/)                                                      |                  [GitHub](https://github.com/elastic/eui)                   |
@@ -146,6 +147,7 @@ Built with:
 | [shadcn/ui](https://ui.shadcn.com/)                                                        |                  [GitHub](https://github.com/shadcn-ui/ui)                  |
 | [shadcn/vue](https://www.shadcn-vue.com/)                                                  |               [GitHub](https://github.com/unovue/shadcn-vue)                |
 | [Siemens iX](https://ix.siemens.io/)                                                       |                   [GitHub](https://github.com/siemens/ix)                   |
+| [Soxa UI](https://soxa-ui.com/)                                                            |                [GitHub](https://github.com/youra-h/soxa-ui)                 |
 | [spartan](https://spartan.ng/)                                                             |               [GitHub](https://github.com/spartan-ng/spartan)               |
 | [Spectrum CSS](https://opensource.adobe.com/spectrum-css/)                                 |               [GitHub](https://github.com/adobe/spectrum-css)               |
 | [Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components/index.html) |         [GitHub](https://github.com/adobe/spectrum-web-components)          |
