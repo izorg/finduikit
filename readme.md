@@ -83,7 +83,7 @@ Built with:
 | [Helsinki Design System](https://hds.hel.fi/)                                              |    [GitHub](https://github.com/City-of-Helsinki/helsinki-design-system)     |
 | [HeroUI](https://heroui.com/)                                                              |               [GitHub](https://github.com/heroui-inc/heroui)                |
 | [Instructure UI](https://instructure.design/)                                              |           [GitHub](https://github.com/instructure/instructure-ui)           |
-| [Intent UI](https://intentui.com/)                                                         |               [GitHub](https://github.com/intentui/intentui)                |
+| [Intent UI](https://intentui.com/)                                                         |               [GitHub](https://github.com/irsyadadl/intentui)               |
 | [Intergalactic](https://developer.semrush.com/intergalactic/)                              |             [GitHub](https://github.com/semrush/intergalactic)              |
 | [Ionic](https://ionicframework.com/)                                                       |           [GitHub](https://github.com/ionic-team/ionic-framework)           |
 | [Kaizen](https://cultureamp.design/)                                                       |        [GitHub](https://github.com/cultureamp/kaizen-design-system)         |
@@ -107,7 +107,7 @@ Built with:
 | [NG Bootstrap](https://ng-bootstrap.github.io/)                                            |           [GitHub](https://github.com/ng-bootstrap/ng-bootstrap)            |
 | [NG-ZORRO](https://ng.ant.design/)                                                         |             [GitHub](https://github.com/NG-ZORRO/ng-zorro-antd)             |
 | [ngx-bootstrap](https://valor-software.com/ngx-bootstrap/)                                 |          [GitHub](https://github.com/valor-software/ngx-bootstrap)          |
-| [NSW](https://designsystem.nsw.gov.au/)                                                    |          [GitHub](https://github.com/digitalnsw/nsw-design-system)          |
+| [NSW](https://designsystem.nsw.gov.au/)                                                    |            [GitHub](https://github.com/NSWGTP/nsw-design-system)            |
 | [Nuxt UI](https://ui.nuxt.com/)                                                            |                    [GitHub](https://github.com/nuxt/ui)                     |
 | [NVIDIA Elements](https://nvidia.github.io/elements/)                                      |                [GitHub](https://github.com/NVIDIA/elements)                 |
 | [Oat](https://oat.ink/)                                                                    |                   [GitHub](https://github.com/knadh/oat)                    |
