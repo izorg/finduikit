@@ -6,6 +6,7 @@ import * as stylex from "@stylexjs/stylex";
 import type { UiKit } from "../../ui-kit";
 
 import { UiKitCardDescription } from "./UiKitCardDescription";
+import { UiKitCardFrameworks } from "./UiKitCardFrameworks";
 import { UiKitCardImage } from "./UiKitCardImage";
 import { UiKitCardResources } from "./UiKitCardResources";
 
@@ -15,6 +16,13 @@ const styles = stylex.create({
   },
   description: {
     flex: "1",
+  },
+  frameworks: {
+    // marginInlineStart: spacingVars["--spacing-2"],
+    verticalAlign: "text-bottom",
+  },
+  headingLink: {
+    display: "inline",
   },
 });
 
@@ -26,17 +34,25 @@ export const UiKitCard = ({ uiKit }: UiKitCardProps) => {
   return (
     <Card key={uiKit.name}>
       <VStack gap={2} xstyle={styles.container}>
-        <Heading level={2} weight="normal">
-          <Link
-            href={uiKit.homepage}
-            rel="noreferrer"
-            size="lg"
-            target="_blank"
-            weight="medium"
-          >
-            {uiKit.name}
-          </Link>
-        </Heading>
+        <div>
+          <Heading display="inline" level={2} weight="normal">
+            <Link
+              display="inline"
+              href={uiKit.homepage}
+              rel="noreferrer"
+              size="lg"
+              target="_blank"
+              weight="medium"
+              xstyle={styles.headingLink}
+            >
+              {uiKit.name}
+            </Link>
+          </Heading>{" "}
+          <UiKitCardFrameworks
+            frameworks={uiKit.frameworks}
+            xstyle={styles.frameworks}
+          />
+        </div>
         <UiKitCardImage uiKit={uiKit} />
         <UiKitCardDescription xstyle={styles.description}>
           {uiKit.description}
