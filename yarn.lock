@@ -8377,9 +8377,6 @@ __metadata:
     google-auth-library: "npm:11.4.1"
     graphql: "npm:17.2.0"
     knip: "npm:6.59.0"
-    linkify-plugin-mention: "npm:4.4.0"
-    linkify-react: "npm:4.4.0"
-    linkifyjs: "npm:4.4.0"
     next: "npm:16.5.3"
     node-html-parser: "npm:9.1.0"
     oxlint: "npm:1.100.0"
@@ -10018,32 +10015,6 @@ __metadata:
     canvas:
       optional: true
   checksum: 10c0/ade1df183c32a0efc2671a134e5d3fbcd7b766a494d50e10b8274d17e43aba42d6cfdba8c87421e84d40d9ea25377cc2b144cb97d979d094a8a81d91a95a18e2
-  languageName: node
-  linkType: hard
-
-"linkify-plugin-mention@npm:4.4.0":
-  version: 4.4.0
-  resolution: "linkify-plugin-mention@npm:4.4.0"
-  peerDependencies:
-    linkifyjs: 4.4.0
-  checksum: 10c0/fcec852b0d97215d9a7f551435eb5585893f48f950b725578c526e87e5cc6434fbb36be5c790a4d71838d06822556001d5673a130477ddf2b327cbbb0790f175
-  languageName: node
-  linkType: hard
-
-"linkify-react@npm:4.4.0":
-  version: 4.4.0
-  resolution: "linkify-react@npm:4.4.0"
-  peerDependencies:
-    linkifyjs: 4.4.0
-    react: ">= 15.0.0"
-  checksum: 10c0/d67cc5cfce04b34eaa0bc40cecfe4f296983600eab8750a26e7c6be46c1500d8f1f36515f281c1708404df0afb1dcb1b31aac7081f25f9c0fef20f5fb0de0b41
-  languageName: node
-  linkType: hard
-
-"linkifyjs@npm:4.4.0":
-  version: 4.4.0
-  resolution: "linkifyjs@npm:4.4.0"
-  checksum: 10c0/0ddef5f2468194640746162dea069770fc7e052e6bb91a81586110c7aaeda66c350f47e27a3b10d953c8922ca3eaf68f291f0a8a0f63d7d79b95a369975c6618
   languageName: node
   linkType: hard
 

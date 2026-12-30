@@ -1,5 +1,3 @@
-import "linkify-plugin-mention";
-
 import { Card, Divider, Heading, Link, VStack } from "@astryxdesign/core";
 import * as stylex from "@stylexjs/stylex";
 

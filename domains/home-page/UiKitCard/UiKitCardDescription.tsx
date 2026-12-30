@@ -1,29 +1,44 @@
-import "linkify-plugin-mention";
+import {
+  Link,
+  type LinkifyPattern,
+  type LinkProps,
+  Text,
+  type TextProps,
+  useLinkify,
+} from "@astryxdesign/core";
+import { cloneElement, isValidElement } from "react";
 
-import { Link, Text, type TextProps } from "@astryxdesign/core";
-import Linkify from "linkify-react";
-import type { IntermediateRepresentation } from "linkifyjs";
+const GITHUB_USER: LinkifyPattern = {
+  href: (match) => `https://github.com/${match[1]}`,
+  pattern: /@(\w+)/g,
+};
 
-const renderLink = ({ attributes, content }: IntermediateRepresentation) => (
-  <Link hasUnderline rel="noreferrer" target="_blank" {...attributes}>
-    {content}
-  </Link>
-);
+type UiKitCardDescriptionProps = {
+  children?: string;
+} & Omit<TextProps, "children">;
 
-export const UiKitCardDescription = ({ children, ...props }: TextProps) => {
+export const UiKitCardDescription = ({
+  children = "",
+  ...props
+}: UiKitCardDescriptionProps) => {
+  const nodes = useLinkify(children, { patterns: [GITHUB_USER] });
+
+  if (!children) {
+    return null;
+  }
+
   return (
     <Text as="p" {...props}>
-      <Linkify
-        options={{
-          defaultProtocol: "https",
-          formatHref: {
-            mention: (href) => `https://github.com${href}`,
-          },
-          render: renderLink,
-        }}
-      >
-        {children}
-      </Linkify>
+      {nodes.map((node) =>
+        isValidElement<LinkProps>(node) && node.type === Link
+          ? cloneElement(node, {
+              hasUnderline: true,
+              isExternalLink: false,
+              rel: "noreferrer",
+              target: "_blank",
+            })
+          : node,
+      )}
     </Text>
   );
 };
