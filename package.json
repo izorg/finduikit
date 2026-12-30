@@ -4,6 +4,10 @@
   "author": "Viacheslav Zavoruev<izorgster@gmail.com>",
   "type": "module",
   "packageManager": "yarn@4.19.0",
+  "sideEffects": [
+    "./app/global.css",
+    "./instrumentation-client.ts"
+  ],
   "scripts": {
     "analyze": "next experimental-analyze",
     "build": "next build",
