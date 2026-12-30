@@ -30,12 +30,6 @@ const RootLayout = (props: LayoutProps<"/">) => {
 
   return (
     <html lang="en" {...stylex.props(styles.html)}>
-      <link
-        href="/opensearch.xml"
-        rel="search"
-        title="Find UI Kit"
-        type="application/opensearchdescription+xml"
-      />
       <body>
         <AstryxProvider>{children}</AstryxProvider>
       </body>
